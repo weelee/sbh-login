@@ -1,0 +1,118 @@
+<!DOCTYPE utml>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="shortcut icon" href="/favicon.ico">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Selangor Business Hub</title>
+  </head>
+
+  <body>
+
+    <div class="position-relative z-0 w-100 h-100 d-flex flex-column">
+
+      <div class="flex-grow-1 position-relative z-0">
+
+        <div 
+          class="d-lg-done position-absolute z-0 w-100 h-100 xy-0 bg-size-cover bg-x-sbh bg-y-0"
+          style="background-image:url('./img/sbh_bg_mob.jpg');"
+        ></div>
+
+        <div 
+          class="d-none d-lg-block position-absolute z-0 w-100 h-100 xy-0 bg-size-cover bg-x-100 bg-y-0"
+          style="background-image:url('./img/sbh_bg.jpg');"
+        ></div>
+
+        <div class="bg-overlay position-absolute z-0 xy-0 w-100 h-100"></div>  
+
+        <div class="d-none d-lg-block position-absolute z-1 xy-logo-sbh">
+          <div class="w-logo">
+            <img class="img-fluid" src="./img/desktop-logo.png">
+          </div>
+        </div>
+
+        <div class="d-none d-lg-block position-absolute z-1 xy-logo-investsel w-logo">
+          <img class="img-fluid" src="./img/desktop-selangorlogo.png">
+        </div>
+
+        <div class="signbox position-absolute w-100 h-100 xy-0 overflow-auto d-flex flex-column align-items-center">
+          
+          <div class="flex-grow-1"><!-- spacer --></div>
+
+          <div 
+            class="flex-shrink-0 w-100 h-100 h-sm-auto bg-pane border border-pane px-4 pt-4 pb-3 px-sm-5 pt-sm-5 d-flex flex-column align-items-center d-md-block"
+            style="max-width:30rem;"
+          >
+
+            <div class="flex-grow-1 d-md-none"><!-- spacer --></div>
+
+            <div class="flex-shrink-0" style="max-width:396px;">
+
+              <h3 class="text-center text-navy font-weight-header mb-4">Registered User</h3>
+
+              <p>
+                <small>If you have an account, sign in with your email address.<br />
+                  By accessing content and participating in Selangor
+                  Business Hub, I am consenting to the Selangor Business Hub
+                  <a onclick="showTermsOfUse()">Terms of Use.</a>
+                </small>
+              </p>
+
+              <form id="account" method="get" novalidate="novalidate" action="./portals.html">
+
+                <div class="text-danger validation-summary-valid" data-valmsg-summary="true">
+                  <ul>
+                    <li style="display:none"></li>
+                  </ul>
+                </div>
+
+                <div class="form-group">
+                  <input placeholder="Email" class="form-control placeholder-black" type="email">
+                  <small class="d-block mt-1 px-2 text-danger">The Email field is required.</small>
+                </div>
+
+                <div class="form-group">
+                  <input placeholder="Password" class="form-control placeholder-black" type="password">
+                  <small class="d-block mt-1 px-2 text-danger">The Password field is required.</small>
+                </div>
+
+                <p><small><a href="/Account/ForgotPassword"><strong>Forgot password?</strong></a></small></p>
+
+                <div class="buttons-wrapper">
+                  <button type="submit" class="btn btn-block bg-navy text-white rounded-0 py-3">Sign In</button>
+                </div>
+
+                <hr class="border-navy">
+
+                <p><small>Don't have an account? <a href="./register.html"><strong>Register as Visitor</strong></a></small></p>
+
+              </form>
+
+              <div class="mt-4 position-relative text-right"><a class="text-red" href="/">BACK TO MAIN PAGE</a></div>
+            </div>
+
+            <div class="flex-grow-1 d-md-none"><!-- spacer --></div>
+
+          </div>
+
+          <div class="flex-grow-1"><!-- spacer --></div>
+        </div>
+
+      </div>
+
+      <div class="flex-shrink-0 position-relative z-1 mt-auto">
+        <div class="bg-white w-100 py-2 px-3 text-center" style="bottom:0; left:0;">
+          <small>Copyright &copy; 2020 Selangor International Business Summit - All Rights Reserved</small>
+        </div>
+      </div>
+
+    </div>
+
+  </body>
+
+</html>

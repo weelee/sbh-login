@@ -1,0 +1,117 @@
+<!DOCTYPE utml>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="shortcut icon" href="/favicon.ico">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Selangor Business Hub</title>
+  </head>
+  <body>
+
+    <div class="position-relative z-0 w-100 h-100 d-flex flex-column">
+
+      <div class="bg-sbh flex-grow-1 max-height-lg-sd position-relative z-0 d-flex flex-column align-items-center justify-content-center">
+
+        <div 
+          class="d-lg-done position-absolute z-0 w-100 h-100 xy-0 bg-size-cover bg-x-sbh bg-y-0"
+          style="background-image:url('./img/sbh_bg_mob.jpg');"
+        ></div>
+
+        <div class="d-lg-none position-absolute z-0 w-100 h-100 xy-0 bg-black-05"></div>
+
+        <div 
+          class="d-none d-lg-block position-absolute z-0 w-100 h-100 xy-0 bg-size-cover bg-x-100 bg-y-0"
+          style="background-image:url('./img/sbh_bg.jpg');"
+        ></div>
+
+        <div class="position-absolute z-1 xy-logo-sbh">
+          <div class="w-logo">
+            <img class="img-fluid" src="./img/desktop-logo.png">
+          </div>
+        </div>
+
+        <div class="position-absolute z-1 xy-logo-investsel w-logo">
+          <img class="img-fluid" src="./img/desktop-selangorlogo.png">
+        </div>
+
+        <a 
+          class="a-sipp wh-a-sipp xy-a-sipp cursor-pointer position-lg-absolute z-1 d-block mb-3 mb-lg-0" 
+          href=""
+        >
+          <img class="w-100 d-lg-none" src="img/SIPP.svg">
+        </a>
+
+        <a 
+          class="a-sibs wh-a-sibs xy-a-sibs cursor-pointer position-lg-absolute z-1 d-block mb-3 mb-lg-0" 
+          href=""
+        >
+          <img class="w-100 d-lg-none" src="img/SIBS.svg">
+        </a>
+
+        <a 
+          class="a-sitec wh-a-sitec xy-a-sitec cursor-pointer position-lg-absolute z-1 d-block mb-3 mb-lg-0" 
+          href=""
+        >
+          <img class="w-100 d-lg-none" src="img/SITEC.svg">
+        </a>
+
+        <div 
+          class="bg-hover-target bg-sipp position-absolute z-0 xy-0 w-100 h-100 bg-size-cover bg-x-100 bg-y-0 opacity-0"
+          style="background-image:url('./img/sbh_ipp_hover.jpg');"
+        ></div>
+
+        <div 
+          class="bg-hover-target bg-sibs position-absolute z-0 xy-0 w-100 h-100 bg-size-cover bg-x-100 bg-y-0 opacity-0"
+          style="background-image:url('./img/sbh_sibs_hover.jpg');"
+        ></div>
+
+        <div 
+          class="bg-hover-target bg-sitec position-absolute z-0 xy-0 w-100 h-100 bg-size-cover bg-x-100 bg-y-0 opacity-0"
+          style="background-image:url('./img/sbh_sitec_hover.jpg');"
+        ></div>
+
+      </div>
+
+      <div class="flex-shrink-0 position-relative z-1 mt-auto">
+        <div class="bg-white w-100 py-2 px-3 text-center" style="bottom:0; left:0;">
+          <small>Copyright &copy; 2020 Selangor International Business Summit - All Rights Reserved</small>
+        </div>
+      </div>
+
+      <div id="recommend_desktop" class="position-absolute w-100 h-100 xy-0 z-2 bg-black-07 d-lg-none d-flex flex-column">
+        <div class="flex-grow-1"></div>
+        <div class="flex-shrink-0 position-relative z-0">
+          <div class="w-recommend-desktop mx-auto">
+            <img class="d-block w-100" src="./img/desktop.svg">
+          </div>
+
+          <div class="my-3 mx-auto w-recommend-text text-center text-uppercase text-white">
+            <b>For the best experience, it is advisable to use a desktop computer</b>
+          </div>
+        </div>
+        <div class="flex-grow-1"></div>
+
+        <div class="position-absolute z-1" style="top:.5rem; right:.5rem;">
+          <button 
+            class="bg-transparent border-0 text-white focus-none"
+            onclick="dismissRecommendation ();"
+          >
+            <span class="h2 my-0">&times;</span>
+          </button>
+        </div>
+      </div>
+
+      <script>
+        function dismissRecommendation () {
+          var element = document.querySelector ('#recommend_desktop');
+          element.parentNode.removeChild (element);
+        }
+      </script>
+
+    </div>
+    
+  </body>
+</html>

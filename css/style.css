@@ -1,0 +1,320 @@
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+a {
+  cursor: pointer !important;
+}
+
+.focus-none:hover,
+.focus-none:focus,
+.focus-none:active {
+  outline: none !important;
+}
+
+.font-weight-header {
+  font-weight: 400;
+}
+
+.xy-0 {
+  top: 0;
+  left: 0;
+}
+
+.x-0 {
+  left: 0;
+}
+
+.y-100 {
+  bottom: 0;
+}
+
+.bg-darkgreen {
+  background-color: #0d0e08;
+}
+
+.gradient-bottom-white {
+  background-image: linear-gradient(0deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 100%);;
+}
+
+.gradient-bottom-darkgreen {
+  background-image: linear-gradient(0deg, rgba(13,14,8,1) 0%, rgba(13,14,8,0) 100%);;
+}
+
+.bg-white-05 {
+  background-color: rgba(255,255,255,.5);
+}
+
+.bg-black-05 {
+  background-color: rgba(0,0,0,.5);
+}
+
+.bg-black-07 {
+  background-color: rgba(0,0,0,.7);
+}
+
+.bg-size-cover {
+  background-size: cover;
+}
+
+.bg-y-0 {
+  background-position-y: 0;
+}
+
+.bg-y-mid {
+  background-position-y: 50%;
+}
+
+.bg-w-100 {
+  background-size: 100% auto;
+}
+
+.bg-x-mid {
+  background-position-x: 50%;
+}
+
+.bg-x-sbh {
+  background-position-x: 65%;
+}
+
+@media (min-width:992px) {
+  .bg-x-sbh { background-position-x: 70%; }  
+}
+
+.bg-x-100 {
+  background-position-x: 100%;
+}
+
+.bg-repeat-none {
+  background-repeat: no-repeat;
+}
+
+.z-0 { 
+  z-index: 0;
+}
+
+.z-1 {
+  z-index: 1;
+}
+
+.z-2 {
+  z-index: 2;
+}
+
+.opacity-0 {
+  opacity: 0;
+}
+
+.wh-a-sipp {
+  width: 55vw;
+  max-width: 15rem;
+}
+
+.wh-a-sibs {
+  width: 55vw;
+  max-width: 15rem;
+}
+
+.wh-a-sitec {
+  width: 55vw;
+  max-width: 15rem;
+}
+
+@media (min-width:992px) {
+  .xy-a-sipp {
+    top: max(18vh, 11vw);
+    right: max(95vh, 57vw);
+  }
+  
+  .wh-a-sipp {
+    width: max(22vh, 15vw);
+    height: max(51vh, 30vw);
+    max-width: none;
+  }
+  
+  .xy-a-sibs {
+    top: max(12vh, 7vw);
+    right: max(59vh, 34vw);
+  }
+  
+  .wh-a-sibs {
+    width: max(22vh, 15vw);
+    height: max(51vh, 30vw);
+    max-width: none;
+  }
+  
+  .xy-a-sitec {
+    top: max(15vh, 9vw);
+    right: max(5vh, 7vw);
+  }
+  
+  .wh-a-sitec {
+    width: max(22vh, 15vw);
+    height: max(51vh, 30vw);
+    max-width: none;
+  }
+  
+  .bg-sbh:hover .bg-hover-target {
+    animation-name: fadeOut;
+    animation-duration: .3s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+  }
+  
+  .bg-sbh:hover .a-sipp:hover ~ .bg-sipp {
+    animation-name: fadeIn;
+    animation-duration: .5s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+  }
+  
+  .bg-sbh:hover .a-sibs:hover ~ .bg-sibs {
+    animation-name: fadeIn;
+    animation-duration: .5s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+  }
+  
+  .bg-sbh:hover .a-sitec:hover ~ .bg-sitec {
+    animation-name: fadeIn;
+    animation-duration: .5s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+  }
+  
+}
+
+.bg-pane {
+  background-color: #f2f2f2 !important;
+}
+
+.border-pane {
+  border-color: #ccc !important;
+}
+
+.border-navy {
+  border-color: #02195B !important;
+}
+
+.text-red {
+  color: #ED3724;
+}
+
+.text-hover-red:hover {
+  color: #ED3724;
+}
+
+a,
+.text-navy {
+  color: #02195B;
+}
+
+a:hover {
+  text-decoration: underline !important;
+}
+
+.bg-navy {
+  background-color: #02195B;
+}
+
+.bg-overlay {
+  background-image: linear-gradient(-20deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.7) 25%, rgba(255,255,255,.7) 100%);
+}
+
+.placeholder-black::placeholder {
+  color: #000 !important;
+}
+
+.xy-logo-sbh {
+  top: 1rem;
+  left: 1rem;
+}
+
+.xy-logo-investsel {
+  bottom: 1rem;
+  right: 1rem;
+}
+
+.w-logo {
+  width: 15vmax;
+  min-width: 12rem;
+  max-width: 90vw;
+}
+
+.mt-welcome {
+  margin-top: 4vh;
+}
+
+@media (min-width:768px) {
+  .mt-welcome { margin-top: 3vh; }
+}
+
+@media (min-width:1200px) {
+  .mt-welcome { margin-top: 11vh; }
+}
+
+.max-w-welcome {
+  max-width: 90vw;
+}
+
+.cta-buttons {
+  width: 100%;
+}
+
+.cta-buttons .wrapper-buttons {
+  padding-right: 2rem;
+  padding-left: 2rem;
+  width: 100%;
+  min-width: 12rem;
+  max-width: 35rem;
+  margin-bottom: 5rem;
+}
+
+.cta-buttons .wrapper-buttons .btn {
+  max-width: 17rem;
+}
+
+.w-recommend-desktop {
+  width: 75vw;
+  max-width: 12rem;
+}
+
+.w-recommend-text {
+  width: 75vw;
+  max-width: 18rem;
+}
+
+@media (min-width:992px) {
+  .cta-buttons .wrapper-buttons { margin-bottom: 5vw; }
+}
+
+@media (min-width:576px) {
+  .w-sm-auto { width: auto !important; }
+  .h-sm-auto { height: auto !important; }
+}
+
+@media (min-width:768px) {
+
+  .position-md-absolute { position: absolute !important; }
+  .position-md-fixed { position: fixed !important; }
+  .h-md-auto { height: auto !important; }
+  .w-md-auto { width: auto !important; }
+
+}
+
+@media (min-width:992px) {
+  .position-lg-absolute {
+    position: absolute !important;
+  }
+
+  .max-height-lg-sd {
+    max-height: 75vw;
+  }
+  
+}
